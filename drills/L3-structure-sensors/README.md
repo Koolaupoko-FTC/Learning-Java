@@ -27,3 +27,4 @@ Swap your 3.1 code with a classmate. Leave exactly **two comments**: one specifi
 - **What it is and isn't:** no-load speed and current are a quick health check. True power output needs a load (an Owner-level extension: time how long each motor takes to lift the same weight on the same spool).
 - Why a 12 V correction: motor speed rises roughly in proportion to battery voltage, so raw RPM from a full and a tired battery can't be compared.
 - In the sim, speeds work but current may read 0 A.
+- **Background:** watch [Intro to Motors: Speed-Torque Curve](https://www.youtube.com/watch?v=lIy8C_yAZ3A) (This is Automation) before running the test; Owners can read the [CTR Electronics testing methodology](https://motors.ctr-electronics.com/dyno/) to see how a pro dyno does it.
