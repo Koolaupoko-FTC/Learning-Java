@@ -62,6 +62,7 @@ Each level folder has a `README.md` (instructions and worksheets), `starter/` (c
 | 3.4 | Display IMU heading; spin and watch the jump at ±180 | IMU, wrap-around |
 | 3.5 🤖 | Read a distance sensor; slow down automatically under 30 cm | sensor feedback |
 | 3.6 | **Code review swap:** review a classmate's 3.1 and leave 2 comments (one praise, one suggestion) | review practice |
+| 3.7 🤖 | **Motor health test:** robot on blocks; measure each motor's free speed (corrected to 12 V) and current; log it and pair the closest motors. Links to [Program Management and HR Track](https://github.com/Koolaupoko-FTC/Learning-Java/wiki/Program-Management-and-HR-Track) | encoders, data, logging |
 
 ## L4: Autonomous (Units 7–8)
 📁 Files: [`L4-autonomous/`](L4-autonomous): instructions, starter code, answer keys
